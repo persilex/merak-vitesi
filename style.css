@@ -1,0 +1,18 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#1c1c1c,#ececec);--soft:light-dark(#5a5a5a,#a8a8a8);--band:#e62117;--line:light-dark(#ececec,#2a2a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Rubik,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:56px 20px 48px}
+header div,main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 14px;font-weight:800}
+header p{margin:0;font-size:18px;max-width:60ch}
+main{padding:32px 20px 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:28px}
+nav a{color:var(--band);font-weight:600}
+section{border-top:1px solid var(--line);padding-top:24px;margin-top:28px}
+h2{font-size:26px;line-height:1.15;margin:0 0 12px}
+h3{font-size:18px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul{padding-inline-start:22px}
+.date{color:var(--soft);font-size:14px}
+a{color:inherit}
